@@ -13,6 +13,13 @@ Default five-role vocabulary. See `docs/agents/triage-labels.md`.
 Single-context — one `CONTEXT.md` plus `docs/adr/` at the repository root. See
 `docs/agents/domain.md`.
 
+### TUI migration (`rewrite`)
+
+When migrating any `git-setup` command, workflow screen (`s`, `verify`, `setup`,
+`test`, `clean`), or TUI component, read `tui-poc/AGENTS.md` before writing
+code. It defines the migration phases, `scriptc` native-compilation constraints,
+and the visual design language anchored by `tui-poc/menu.ts` and `tui-poc/s.ts`.
+
 ### Pull request history
 
 - Keep each pull-request branch linear and create one merge commit into `master`.

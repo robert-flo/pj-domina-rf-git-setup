@@ -1,0 +1,22 @@
+{
+  "name": "git-setup-tui-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node menu.ts",
+    "start:s": "node s.ts",
+    "test": "GIT_SETUP_TEST=1 GIT_S_TEST=1 node --test menu.test.ts s.test.ts",
+    "build:menu": "scriptc build menu.ts -o bin/git-setup-menu",
+    "build:s": "scriptc build s.ts -o bin/s-tui",
+    "build": "npm run build:menu && npm run build:s"
+  },
+  "dependencies": {
+    "tui": "^0.2.1"
+  },
+  "devDependencies": {
+    "scriptc": "^0.5.0"
+  },
+  "allowScripts": {
+    "scriptc@0.5.0": true
+  }
+}
